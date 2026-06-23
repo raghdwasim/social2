@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DEZIGN ARENA - Social Media Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="dashboard">
+    <header class="header">
+      <div>
+        <h1>Social Media Dashboard</h1>
+        <p class="date-range">Last 30 days • Jan 1, 2026 - Jan 31, 2026</p>
+      </div>
+      <div class="header-actions">
+        <select class="date-picker">
+          <option>Last 30 days</option>
+          <option>Last 90 days</option>
+          <option>This year</option>
+        </select>
+        <button class="export-btn"><i class="fas fa-download"></i> Export</button>
+      </div>
+    </header>
+
+    <!-- Platform Filter -->
+    <div class="platform-filter">
+      <button class="platform-btn active"><i class="fab fa-facebook"></i> Facebook</button>
+      <button class="platform-btn"><i class="fab fa-instagram"></i> Instagram</button>
+      <button class="platform-btn"><i class="fab fa-linkedin"></i> LinkedIn</button>
+      <button class="platform-btn"><i class="fab fa-twitter"></i> Twitter</button>
+      <button class="platform-btn"><i class="fab fa-tiktok"></i> TikTok</button>
+    </div>
+
+    <!-- Stats Cards -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-header">
+          <i class="fas fa-bullseye stat-icon blue"></i>
+          <span class="stat-change up">+2.59%</span>
+        </div>
+        <h3>43.03%</h3>
+        <p>CTR</p>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-header">
+          <i class="fas fa-eye stat-icon green"></i>
+          <span class="stat-change up">+1.48%</span>
+        </div>
+        <h3>168K</h3>
+        <p>Reach</p>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-header">
+          <i class="fas fa-dollar-sign stat-icon yellow"></i>
+          <span class="stat-change up">+6.79%</span>
+        </div>
+        <h3>$9,800</h3>
+        <p>Ad Spend</p>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-header">
+          <i class="fas fa-users stat-icon purple"></i>
+          <span class="stat-change down">-2.71%</span>
+        </div>
+        <h3>42.6K</h3>
+        <p>Total Followers</p>
+      </div>
+    </div>
+
+    <!-- Charts Row -->
+    <div class="charts-grid">
+      <div class="chart-card">
+        <h3>Reach by Day</h3>
+        <canvas id="reachChart"></canvas>
+      </div>
+
+      <div class="chart-card">
+        <h3>Engagement Rate</h3>
+        <canvas id="engagementChart"></canvas>
+      </div>
+    </div>
+
+    <!-- Bottom Row -->
+    <div class="bottom-grid">
+      <div class="table-card">
+        <h3>Paid Actions by City</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>City</th>
+              <th>Impressions</th>
+              <th>Reach</th>
+              <th>CTR</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>New York</td>
+              <td>345,332</td>
+              <td>53,643</td>
+              <td>34.29%</td>
+            </tr>
+            <tr>
+              <td>London</td>
+              <td>293,842</td>
+              <td>38,933</td>
+              <td>34.03%</td>
+            </tr>
+            <tr>
+              <td>Dubai</td>
+              <td>198,421</td>
+              <td>42,699</td>
+              <td>63.12%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="chart-card">
+        <h3>Followers by Platform</h3>
+        <canvas id="followersChart"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
